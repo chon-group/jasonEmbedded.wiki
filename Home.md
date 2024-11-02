@@ -24,3 +24,6 @@ echo "deb [trusted=yes] http://packages.chon.group/ chonos main" | sudo tee /etc
 sudo apt update
 sudo apt install jason-embedded
 ```
+
+## How to use?
+Consult the [jasonEmbedded StdLib](jasonEmbedded-StdLib)
