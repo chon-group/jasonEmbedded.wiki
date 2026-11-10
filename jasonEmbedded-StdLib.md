@@ -39,6 +39,8 @@ Communicator BDI-agent Architecture is a customized Jason agent architecture, wi
 
 
 ### Read more
+- Freitas, B.P.T., Lazarin, N., Pantoja, C.E., Jatoba, N., Pinto, V., Viterbo, J. (2026). A Migration Control Approach to Improve Security for Open MAS in IoT Networks. In: Mathieu, P., De la Prieta, F. (eds) Advances in Practical Applications of Agents, Multi-Agent Systems, and Computational Social Science: The PAAMS Collection. PAAMS Workshop 2025. Lecture Notes in Computer Science(), vol 16031. Springer, Cham. DOI: 10.1007/978-3-032-07638-0_21 https://www.researchgate.net/publication/393007596
+
 - Souza de Jesus, Vinicius & Pantoja, Carlos. (2025). __Comunicabilidade e Mobilidade Entre Sistemas Multiagentes Embarcados e Distribuídos__. Dissertação (mestrado) - Instituto de Computação, Universidade Federal Fluminense (UFF). Niterói https://doi.org/10.13140/RG.2.2.10479.96163. 
 
 - PINTO, Vinicius Machado; JATOBA, Nicolas da Silva; LAZARIN, Nilson Mori. __A proposal for migration policies for an agent society__. In: WORKSHOP-SCHOOL ON AGENTS, ENVIRONMENTS, AND APPLICATIONS (WESAAC), 17. , 2023, Pelotas/RS. Anais [...]. Porto Alegre: Sociedade Brasileira de Computação, 2023 . p. 8-13. ISSN 2326-5434. DOI: https://doi.org/10.5753/wesaac.2023.33444.
