@@ -24,7 +24,7 @@ JasonEmbedded Distributions is composed by ARGO, Communicator, Mailer, and Vellu
 - Lazarin, N.M., Pantoja, C.E., Viterbo, J. (2024). __Dealing with the Unpredictability of Physical Resources in Real-World Multi-agent Systems__. In: Rocha, A.P., Steels, L., van den Herik, J. (eds) Agents and Artificial Intelligence. ICAART 2023. Lecture Notes in Computer Science(), vol 14546. Springer, Cham. [https://doi.org/10.1007/978-3-031-55326-4_3](https://www.researchgate.net/publication/378961821_Dealing_with_the_Unpredictability_of_Physical_Resources_in_Real-World_Multi-agent_Systems)
 
 ## Communicator
-Communicator BDI-agent Architecture is a customized Jason agent architecture, with the ability to communicate with agents from other MAS, which also have Communicator agents. It allow agents from different MAS to interact, exchange knowledge and even collaborate between them. These agent architecture is a client instance of the [ContextNet IoMT Middleware](https://wiki.lac.inf.puc-rio.br/doku.php).
+[Communicator BDI-agent Architecture](https://github.com/chon-group/Concierge) is a customized Jason agent architecture, with the ability to communicate with agents from other MAS, which also have Communicator agents. It allow agents from different MAS to interact, exchange knowledge and even collaborate between them. These agent architecture is a client instance of the [ContextNet IoMT Middleware](https://wiki.lac.inf.puc-rio.br/doku.php).
 
 
 |New Action provided|Description|
